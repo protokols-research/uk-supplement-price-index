@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the project and include the version you used."
+title: "UK Supplement Price Index"
+authors:
+  - name: "Protokols Research"
+version: "1.0.0"
+type: dataset
+repository-code: "https://github.com/protokols-research/uk-supplement-price-index"
+url: "https://github.com/protokols-research/uk-supplement-price-index"
